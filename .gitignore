@@ -1,7 +1,15 @@
 # Compiled binaries
 *.out
 *.exe
+*.bin
 a.out
+sol
+
+# CPH (Competitive Programming Helper) VS Code extension
+.cph/
 
 # VS Code
 .vscode/
+
+# macOS
+.DS_Store
