@@ -16,7 +16,7 @@ int main() {
     for (int i = 1; i <= n; i++) {
         for (int cut: cuts) {
             if (i - cut >= 0 && dp[i - cut] != INT_MIN) {
-                dp[i] = max(dp[i], dp[i - cut] + 1)
+                dp[i] = max(dp[i], dp[i - cut] + 1);
                 //If it fails, either would produce and INT_MIN
             }
         }

@@ -39,7 +39,7 @@ int main() {
         else {
             int k;
             cin >> k;
-            legendary_sort(k, permutation);
+            legenday_sort(k, permutation);
         }
 
     }
