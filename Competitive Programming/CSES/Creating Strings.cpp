@@ -1,3 +1,5 @@
+// CSES 1622 Creating Strings · 2026-07-05 · result: ?
+// Idea: Count via multinomial; backtrack letter counts to list strings in order
 #include <bits/stdc++.h>
 
 using namespace std;

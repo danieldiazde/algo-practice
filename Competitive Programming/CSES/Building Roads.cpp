@@ -1,3 +1,5 @@
+// CSES 1666 Building Roads · 2026-04-09 · result: ?
+// Idea: BFS finds components; link consecutive component representatives with roads
 #include <bits/stdc++.h>
 
 using namespace std;

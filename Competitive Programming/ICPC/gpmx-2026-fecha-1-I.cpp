@@ -1,3 +1,5 @@
+// ICPC gpmx-2026-fecha-1-I ? · 2026-04-22 · result: ?
+// Idea: Left and right sweeps over comparisons; b[i] = max of both
 #include <bits/stdc++.h>
 
 #define nl "\n"

@@ -1,3 +1,5 @@
+// Codeforces 1201A Important Exam · 2026-04-10 · result: ?
+// Idea: Per question, most common answer times its points, summed
 #include <bits/stdc++.h>
 
 #define ll long long

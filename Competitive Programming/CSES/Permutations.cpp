@@ -1,3 +1,5 @@
+// CSES 1070 Permutations · 2026-06-01 · result: ?
+// Idea: Interleave middle-outward values with descending n to avoid adjacent diffs
 #include "bits/stdc++.h"
 #define nl "\n"
 using ll = long long;

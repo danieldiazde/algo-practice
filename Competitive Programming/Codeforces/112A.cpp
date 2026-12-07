@@ -1,3 +1,5 @@
+// Codeforces 112A Petya and Strings · 2026-04-06 · result: ?
+// Idea: Compare strings character by character case-insensitively
 #include <bits/stdc++.h>
 using namespace std;
 

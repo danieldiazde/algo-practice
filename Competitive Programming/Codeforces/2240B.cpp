@@ -1,3 +1,5 @@
+// Codeforces 2240B ? · 2026-06-27 · result: ?
+// Idea: Cells outside forced region are free: answer 2^free mod 998244353
 #include <bits/stdc++.h>
 using namespace std;
 

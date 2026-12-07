@@ -1,3 +1,5 @@
+// Codeforces 189A Cut Ribbon · 2026-04-06 · result: ?
+// Idea: Unbounded knapsack DP maximizing piece count for each length
 #include <bits/stdc++.h>
 using namespace std;
 

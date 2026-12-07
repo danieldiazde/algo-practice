@@ -1,3 +1,5 @@
+// Codeforces 282A Bit++ · 2026-04-06 · result: ?
+// Idea: Middle character tells increment or decrement; apply to x
 #include <bits/stdc++.h>
 using namespace std;
 

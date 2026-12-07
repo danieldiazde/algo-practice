@@ -1,3 +1,5 @@
+// Codeforces 141A Amusing Joke · 2026-04-06 · result: ?
+// Idea: Sort pile and concatenated names; YES iff they are equal
 #include <bits/stdc++.h>
 using namespace std;
 

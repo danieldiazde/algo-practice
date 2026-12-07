@@ -1,3 +1,5 @@
+// Codeforces 467C George and Job · 2026-05-12 · result: ?
+// Idea: Memoized DP over position and remaining blocks: skip or take m
 #include <bits/stdc++.h>
 
 #define nl "\n"

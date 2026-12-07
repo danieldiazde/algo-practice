@@ -1,3 +1,5 @@
+// CSES 1092 Two Sets · 2026-06-28 · result: ?
+// Idea: Possible iff n(n+1)/2 even; pair smallest with largest numbers
 #include <bits/stdc++.h>
 
 using ll = long long;

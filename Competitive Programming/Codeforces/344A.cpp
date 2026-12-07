@@ -1,3 +1,5 @@
+// Codeforces 344A Magnets · 2026-04-06 · result: ?
+// Idea: Count positions where a magnet differs from the previous one
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,3 +1,5 @@
+// Codeforces 115A Party · 2026-04-09 · result: ?
+// Idea: Answer is max depth of the employee forest, via DFS from roots
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,3 +1,5 @@
+// ICPC gpmx-2026-fecha-1-A ? · 2026-04-20 · result: ?
+// Idea: YES iff payment covers total price plus 10% rounded up
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,3 +1,5 @@
+// Codeforces 230A Dragons · 2026-04-06 · result: ?
+// Idea: Sort dragons by strength, fight in order, gaining bonuses
 #include <bits/stdc++.h>
 using namespace std;
 

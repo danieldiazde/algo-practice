@@ -1,3 +1,5 @@
+// Codeforces 1201C Maximum Median · 2026-04-10 · result: ?
+// Idea: Sort; greedily raise median and upper half level by level with k
 #include <bits/stdc++.h>
 using namespace std;
 #define ll long long

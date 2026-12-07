@@ -1,3 +1,5 @@
+// ICPC gpmx-2026-fecha-1-E ? · 2026-04-18 · result: ?
+// Idea: Sieve primes; DFS products with non-decreasing primes gives required order
 #include <bits/stdc++.h>
 using namespace std;
 

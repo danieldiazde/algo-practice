@@ -1,3 +1,5 @@
+// Codeforces 1475B New Year's Number · 2026-04-06 · result: ?
+// Idea: Reachability DP over sums of 2020s and 2021s up to max n
 #include <bits/stdc++.h>
 using namespace std;
 

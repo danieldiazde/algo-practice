@@ -1,3 +1,5 @@
+// Codeforces 50A Domino piling · 2026-04-06 · result: ?
+// Idea: Every domino covers two cells, so answer is m*n/2
 #include <bits/stdc++.h>
 using namespace std;
 

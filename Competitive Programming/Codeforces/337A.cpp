@@ -1,3 +1,5 @@
+// Codeforces 337A Puzzles · 2026-04-06 · result: ?
+// Idea: Distribute pieces evenly; print starting position for each child
 #include <bits/stdc++.h>
 using namespace std;
 

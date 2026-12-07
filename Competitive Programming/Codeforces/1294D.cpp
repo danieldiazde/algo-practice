@@ -1,3 +1,5 @@
+// Codeforces 1294D MEX maximizing · 2026-04-17 · result: ?
+// Idea: Count residues mod x; advance MEX while its residue is available
 #include <bits/stdc++.h>
 using namespace std;
 

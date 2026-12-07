@@ -1,3 +1,5 @@
+// Codeforces 977E Cyclic Components · 2026-04-08 · result: ?
+// Idea: BFS components; count those where every vertex has degree two
 #include <bits/stdc++.h>
 using namespace std;
 

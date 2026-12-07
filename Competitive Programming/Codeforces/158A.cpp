@@ -1,3 +1,5 @@
+// Codeforces 158A Next Round · 2026-04-06 · result: ?
+// Idea: Count positive scores at least the k-th place score
 #include <bits/stdc++.h>
 using namespace std;
 

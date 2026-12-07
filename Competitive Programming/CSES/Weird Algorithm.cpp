@@ -1,3 +1,5 @@
+// CSES 1068 Weird Algorithm · 2026-05-31 · result: ?
+// Idea: Simulate Collatz sequence until 1 using long long
 #include <bits/stdc++.h>
 
 using namespace std;

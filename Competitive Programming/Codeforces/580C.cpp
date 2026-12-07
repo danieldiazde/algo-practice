@@ -1,3 +1,5 @@
+// Codeforces 580C Kefa and Park · 2026-04-06 · result: ?
+// Idea: DFS tracking consecutive cats; count reachable leaves within limit m
 #include <bits/stdc++.h>
 #define ll long long
 using namespace std;

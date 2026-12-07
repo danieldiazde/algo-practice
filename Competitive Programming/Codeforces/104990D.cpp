@@ -1,3 +1,5 @@
+// Codeforces Gym 104990D Dynamic Park Pricing · 2026-04-12 · result: ?
+// Idea: Walk price brackets, charging each bracket's minutes until time runs out
 #include <bits/stdc++.h>
 
 #define ll long long

@@ -1,3 +1,5 @@
+// Codeforces 236A Boy or Girl · 2026-04-06 · result: ?
+// Idea: Gender decided by parity of distinct characters in username
 #include <bits/stdc++.h>
 using namespace std;
 

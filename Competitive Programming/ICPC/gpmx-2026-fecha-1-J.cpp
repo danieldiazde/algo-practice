@@ -1,3 +1,5 @@
+// ICPC gpmx-2026-fecha-1-J ? · 2026-04-20 · result: ?
+// Idea: Even-sum triples: C(evens,3) + C(odds,2)*evens, mod 1e9+7
 #include <bits/stdc++.h>
 using namespace std;
 

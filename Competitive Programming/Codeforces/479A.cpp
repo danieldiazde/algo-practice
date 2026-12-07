@@ -1,3 +1,5 @@
+// Codeforces 479A Expression · 2026-04-06 · result: ?
+// Idea: Prints the distributive identity (a+b)*c = a*c+b*c
 #include <bits/stdc++.h>
 using namespace std;
 

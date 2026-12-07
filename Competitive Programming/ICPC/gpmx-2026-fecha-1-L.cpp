@@ -1,3 +1,5 @@
+// ICPC gpmx-2026-fecha-1-L ? · 2026-04-22 · result: ?
+// Idea: Unfinished: handles swap queries; sort query not implemented
 #include <bits/stdc++.h>
 
 using ll = long long;

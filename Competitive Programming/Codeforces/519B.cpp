@@ -1,3 +1,5 @@
+// Codeforces 519B A and B and Compilation Errors · 2026-04-09 · result: ?
+// Idea: Differences of consecutive list sums reveal each fixed error
 #include <bits/stdc++.h>
 
 using namespace std;

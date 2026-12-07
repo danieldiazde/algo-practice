@@ -1,3 +1,5 @@
+// Codeforces 71A Way Too Long Words · 2026-04-06 · result: ?
+// Idea: Abbreviate words longer than 10 as first + count + last
 #include <bits/stdc++.h>
 using namespace std;
 

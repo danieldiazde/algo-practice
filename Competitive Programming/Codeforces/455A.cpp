@@ -1,3 +1,5 @@
+// Codeforces 455A Boredom · 2026-04-06 · result: ?
+// Idea: House-robber DP over values, weighting each value by its total
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,3 +1,5 @@
+// ICPC gpmx-2026-fecha-1-G ? · 2026-04-20 · result: ?
+// Idea: Count values already seen using a boolean array
 #include <bits/stdc++.h>
 using namespace std;
 

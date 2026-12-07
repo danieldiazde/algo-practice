@@ -1,3 +1,5 @@
+// CSES 1754 Coin Piles · 2026-07-01 · result: ?
+// Idea: YES iff a+b divisible by 3 and max(a,b) <= 2*min(a,b)
 #include <bits/stdc++.h>
 
 using ll = long long;

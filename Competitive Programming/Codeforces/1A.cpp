@@ -1,3 +1,5 @@
+// Codeforces 1A Theatre Square · 2026-04-06 · result: ?
+// Idea: Ceil(n/a) times ceil(m/a) flagstones
 #include <bits/stdc++.h>
 using namespace std;
 

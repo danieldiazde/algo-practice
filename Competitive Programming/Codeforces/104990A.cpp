@@ -1,3 +1,5 @@
+// Codeforces Gym 104990A Apartment Tycoon · 2026-04-12 · result: ?
+// Idea: Simulate months: collect rent, buy apartments greedily until reaching c
 #include <bits/stdc++.h>
 
 using namespace std;

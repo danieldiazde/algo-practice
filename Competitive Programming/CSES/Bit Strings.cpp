@@ -1,3 +1,5 @@
+// CSES 1617 Bit Strings · 2026-04-22 · result: ?
+// Idea: Answer is 2^n mod 1e9+7 via fast modular exponentiation
 #include <bits/stdc++.h>
 
 using ll = long long;

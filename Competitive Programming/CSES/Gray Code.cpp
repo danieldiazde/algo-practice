@@ -1,3 +1,5 @@
+// CSES 2205 Gray Code · 2026-07-02 · result: ?
+// Idea: i XOR (i>>1) gives the i-th Gray code; print bits
 #include <bits/stdc++.h>
 
 #define nl "\n"

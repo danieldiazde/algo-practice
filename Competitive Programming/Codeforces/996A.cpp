@@ -1,3 +1,5 @@
+// Codeforces 996A Hit the Lottery · 2026-04-06 · result: ?
+// Idea: Greedy with bills 100, 20, 10, 5, 1
 #include <bits/stdc++.h>
 using namespace std;
 

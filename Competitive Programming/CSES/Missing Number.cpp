@@ -1,3 +1,5 @@
+// CSES 1083 Missing Number · 2026-05-31 · result: ?
+// Idea: Mark seen numbers in a boolean array, print the unmarked one
 #include <bits/stdc++.h>
 
 using namespace std;

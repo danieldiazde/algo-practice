@@ -1,3 +1,5 @@
+// Codeforces 1462D Add to Neighbour and Remove · 2026-04-22 · result: ?
+// Idea: Try most chunks k dividing sum; check greedy prefix split; answer n-k
 #include <bits/stdc++.h>
 using namespace std;
 

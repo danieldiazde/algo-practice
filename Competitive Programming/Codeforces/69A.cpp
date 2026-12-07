@@ -1,3 +1,5 @@
+// Codeforces 69A Young Physicist · 2026-04-06 · result: ?
+// Idea: Sum force vectors; equilibrium iff every component sums to zero
 #include <bits/stdc++.h>
 using namespace std;
 

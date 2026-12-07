@@ -1,3 +1,5 @@
+// Codeforces 1324A Yet Another Tetris Problem · 2026-04-22 · result: ?
+// Idea: YES iff all column heights share the same parity
 #include <bits/stdc++.h>
 
 using namespace std;

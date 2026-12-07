@@ -1,3 +1,5 @@
+// CSES 1069 Repetitions · 2026-06-01 · result: ?
+// Idea: Scan string tracking current run length; keep the maximum run
 #include "bits/stdc++.h"
 #define nl "\n"
 using ll = long long;

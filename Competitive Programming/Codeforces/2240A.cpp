@@ -1,3 +1,5 @@
+// Codeforces 2240A ? · 2026-06-27 · result: ?
+// Idea: Greedy over costs 1,2,4,...: take up to k of each
 #include <bits/stdc++.h>
 using namespace std;
 

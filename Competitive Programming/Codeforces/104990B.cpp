@@ -1,3 +1,5 @@
+// Codeforces Gym 104990B Balindromes · 2026-04-13 · result: ?
+// Idea: Count palindromes <= x by length and left half; answer f(r)-f(l-1)
 #include <bits/stdc++.h>
 
 using namespace std;

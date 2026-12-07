@@ -1,3 +1,5 @@
+// CSES 1071 Number Spiral · 2026-04-23 · result: ?
+// Idea: Layer = max(x,y); offset from layer^2 depends on layer parity
 #include <bits/stdc++.h>
 using namespace std;
 

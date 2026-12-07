@@ -1,3 +1,5 @@
+// CSES 2165 Tower of Hanoi · 2026-07-05 · result: ?
+// Idea: Classic recursion: move n-1 to aux, move largest, move back
 #include <bits/stdc++.h>
 
 #define nl "\n"

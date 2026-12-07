@@ -1,3 +1,5 @@
+// Codeforces 131A cAPS lOCK · 2026-04-06 · result: ?
+// Idea: If all caps or all caps except first, flip every letter's case
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,3 +1,5 @@
+// CSES 1755 Palindrome Reorder · 2026-07-01 · result: ?
+// Idea: Count letters; at most one odd count; build half, middle, mirror
 #include "bits/stdc++.h"
 #define nl "\n"
 using ll = long long;

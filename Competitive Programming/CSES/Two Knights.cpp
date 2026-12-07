@@ -1,3 +1,5 @@
+// CSES 1072 Two Knights · 2026-06-28 · result: ?
+// Idea: C(k^2,2) minus 4(k-1)(k-2) attacking pairs for each k
 #include <bits/stdc++.h>
 
 using ll = long long;

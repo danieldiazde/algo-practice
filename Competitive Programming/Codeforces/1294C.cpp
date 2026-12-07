@@ -1,3 +1,5 @@
+// Codeforces 1294C Product of Three Numbers · 2026-04-17 · result: ?
+// Idea: Take smallest factor a, then smallest factor b>a of n/a
 #include <bits/stdc++.h>
 
 using namespace std;

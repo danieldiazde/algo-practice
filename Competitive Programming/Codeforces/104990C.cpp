@@ -1,3 +1,5 @@
+// Codeforces Gym 104990C Counting Relative Lists · 2026-04-13 · result: ?
+// Idea: Unfinished: only reads input; notes on coprime-neighbour counting
 #include <bits/stdc++.h>
 
 

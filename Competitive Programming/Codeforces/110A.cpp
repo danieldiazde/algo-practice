@@ -1,3 +1,5 @@
+// Codeforces 110A Nearly Lucky Number · 2026-04-06 · result: ?
+// Idea: Count 4s and 7s, then check that count is lucky
 #include <bits/stdc++.h>
 using namespace std;
 

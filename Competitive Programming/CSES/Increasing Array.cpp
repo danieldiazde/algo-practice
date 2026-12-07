@@ -1,3 +1,5 @@
+// CSES 1094 Increasing Array · 2026-05-31 · result: ?
+// Idea: Track running max; add the deficit of each smaller element
 #include <bits/stdc++.h>
 
 using namespace std;

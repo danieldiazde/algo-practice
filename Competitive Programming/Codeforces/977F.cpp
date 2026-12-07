@@ -1,3 +1,5 @@
+// Codeforces 977F Consecutive Subsequence · 2026-05-11 · result: ?
+// Idea: DP via hashmap: best[x] = best[x-1]+1, then rebuild indices
 #include <bits/stdc++.h>
 
 #define nl "\n"

@@ -1,3 +1,5 @@
+// Codeforces 4A Watermelon · 2026-04-06 · result: ?
+// Idea: YES iff w is even and greater than 2
 #include <bits/stdc++.h>
 using namespace std;
 
