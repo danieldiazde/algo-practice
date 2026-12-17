@@ -1,39 +1,31 @@
-// CSES 1069 Repetitions · 2026-06-01 · result: ?
-// Idea: Scan string tracking current run length; keep the maximum run
-#include "bits/stdc++.h"
-#define nl "\n"
-using ll = long long;
+#include <bits/stdc++.h>
 using namespace std;
+using ll = long long;
+#define nl "\n"
 
 int main() {
-    ios_base::sync_with_stdio(false); cin.tie(nullptr);
+    ios::sync_with_stdio(false); cin.tie(nullptr);
 
+    int count = 0;
+    int best = 1;
     string s;
+    char curr = ' ';
     cin >> s;
 
-    unordered_map<char, int> hash_table;
 
-    char current_character;
-    char prev_character = s[0];
-    hash_table[s[0]] += 1;
-    int max_value = 1;
-
-
-    for (int i = 1; i < s.size(); ++i) {
-        current_character = s[i];
-        hash_table[current_character] += 1;
-        if (current_character != prev_character) {
-            max_value = max(hash_table[prev_character], max_value);
-            hash_table[prev_character] = 0;
+    for (int i = 0; i < (int)s.size(); ++i) {
+        if (s[i] == curr) count++;
+        else {
+            best = max(best, count);
+            curr = s[i];
+            count = 1;
         }
-        prev_character = current_character;
     }
-
-    max_value = max(max_value, hash_table[prev_character]);
-
-    cout << max_value << nl;
+    cout << max(best, count) << nl;
 
 
 
     return 0;
 }
+
+// g++ -std=c++20 -O2 -Wall -fsanitize=address,undefined sol.cpp
